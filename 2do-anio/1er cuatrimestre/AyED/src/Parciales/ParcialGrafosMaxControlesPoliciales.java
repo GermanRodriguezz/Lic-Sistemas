@@ -1,12 +1,22 @@
 package Parciales;
 
 import java.util.Iterator;
-import java.util.LinkedList;
-import java.util.List;
+
 
 import tp5.grafos.src.tp5.ejercicio1.Edge;
 import tp5.grafos.src.tp5.ejercicio1.Graph;
 import tp5.grafos.src.tp5.ejercicio1.Vertex;
+
+/*
+ * 
+ * Implemente la clase parcial y el método ??? resolver(Grafo<???> ciudades, String origen, String
+destino, int maxControles). Se quiere calcular el máximo tiempo en tránsito desde una ciudad origen
+hacia una destino, teniendo en cuenta que debido a la pandemia todas las rutas existentes se
+encuentran bajo el control policial en las rutas. Se busca evitar aquellas rutas entre dos ciudades con
+más de una determinada cantidad de controles policiales (indicando en el argumento “maxControles”).
+Además, para cada ciudad se conoce el nombre y el límite de días en el que una persona en tránsito
+puede permanecer allí.
+ * */
 
 public class ParcialGrafosMaxControlesPoliciales {
 	public class nodo{
